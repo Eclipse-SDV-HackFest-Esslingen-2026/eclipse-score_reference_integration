@@ -109,6 +109,13 @@
                         "//score/mw/log/legacy_non_verbose_api:unit_test"
                     ]
                 }
+            },
+            "score_diagnostics": {
+                "repo": "https://github.com/Eclipse-SDV-HackFest-Esslingen-2026/eclipse-score_inc_diagnostics.git",
+                "hash": "88fd66087bd3be79e3c66d9656f4f30c27ee09e8",
+                "metadata": {
+                    "code_root_path": "//src/..."
+                }
             }
         },
         "tooling": {
