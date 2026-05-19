@@ -77,3 +77,9 @@ git_override(
     commit = "80feaae8ffaa2448c3872011b724e1668ad2930e",
     remote = "https://github.com/eclipse-score/logging.git",
 )
+
+bazel_dep(name = "score_diagnostics")
+local_path_override(
+    module_name = "score_diagnostics",
+    path = "/workspaces/eclipse-score_reference_integration/score_diagnostics",
+)
